@@ -1496,7 +1496,7 @@ static const Clock_Ip_SelectorConfigType Clock_Ip_SelectorConfigurations_1[CLOCK
     #if CLOCK_IP_CONFIGURED_SELECTORS_1_NO > 1U
     {
         GMAC_TS_CLK,                    /* Clock name associated to selector */
-        FIRC_CLK,                    /* Name of the selected input source */
+        PLL_PHI0_CLK,                    /* Name of the selected input source */
     },
     #endif
 
